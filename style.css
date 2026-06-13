@@ -1,0 +1,68 @@
+/* Center all content globally */
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 30px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Centered container with left justified text for winning conditions */
+.rules-container {
+    display: inline-block;
+    text-align: left;
+}
+
+/* Center and balance the horizontal rule */
+.divider {
+    width: 350px; /* Sized to be wider than the row of buttons */
+    margin: 20px auto;
+}
+
+.game-buttons button {
+    margin: 0 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Utility class to return to Initial Page Display */
+.hidden {
+    display: none !important;
+}
+
+/* Flexbox used to center the internal left-justified blocks */
+#results-container {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Thin solid border, subtly light grey background, left justified, bold, larger font */
+.results-box {
+    border: 1px solid #000;
+    background-color: #f0f0f0; 
+    padding: 20px;
+    text-align: left;
+    font-weight: bold;
+    font-size: 1.2em;
+    margin-bottom: 20px;
+    width: fit-content;
+}
+
+/* Win counter styling */
+.win-counter {
+    text-align: left;
+    margin-bottom: 20px;
+    font-size: 1.1em;
+}
+
+#btn-play-again {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+}
