@@ -3,30 +3,51 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="author" content="Nicholas Aaron Hewitt">
-    <title>Bear Ninja Hunter</title>
+    <title>Bear Ninja Hunter Revisited</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div id="game-output">Waiting for player...</div>
+    <div class="container">
+        <h2>Bear, Ninja, Hunter</h2>
+        
+        <p>Play against the computer!</p>
+        
+        <div class="rules-container">
+            <ul>
+                <li>The Bear Beats the Hunter.</li>
+                <li>The Hunter beats the Ninja.</li>
+                <li>And the Ninja beats the Bear.</li>
+            </ul>
+        </div>
 
-    <script>
-        // Get the player's name
-        let playerName = prompt("Welcome to Bear Hunter Ninja! Please enter your name to get started:");
+        <p>Click a button below to select your choice.</p>
 
-        // Say hello with a popup
-        alert("Hi " + playerName + " Let\'s Play!!");
+        <hr class="divider">
 
-        // Ask the player for their move
-        let playerChoice = prompt("Who are you: Bear, Ninja, or Hunter?");
+        <div class="game-buttons">
+            <button id="btn-bear">Bear</button>
+            <button id="btn-ninja">Ninja</button>
+            <button id="btn-hunter">Hunter</button>
+        </div>
 
-        // The computer always picks Bear
-        const computerChoice = "Bear";
+        <hr class="divider">
 
-        // Put the message on the webpage
-        document.getElementById("game-output").innerHTML = `${playerName}, You picked ${playerChoice}!<br><br>The computer picked ${computerChoice}!`;
+        <div id="results-container" class="hidden">
+            <div class="results-box">
+                <p id="round-result-text"></p>
+            </div>
+            
+            <div class="win-counter">
+                <p>Your Wins: <span id="player-score">0</span></p>
+                <p>Computer Wins: <span id="computer-score">0</span></p>
+            </div>
+            
+            <hr class="divider">
+            
+            <button id="btn-play-again">Play Again?</button>
+        </div>
+    </div>
 
-        // Put the message in the developer console 
-        console.log(`${playerName}, You picked ${playerChoice}!\nThe computer picked ${computerChoice}!`);
-    </script>
+    <script src="script.js"></script>
 </body>
 </html>
